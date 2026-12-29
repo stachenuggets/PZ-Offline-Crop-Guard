@@ -1,5 +1,5 @@
 name=Offline Crop Guard
 id=OfflineCropGuard
-description=Crops don't dry out, sicken, wither or rot while everyone who looks after them is offline.
+description=Crops don't dry out, sicken, wither or rot while everyone who looks after them is offline: the planter, their faction and their safehouse members. Turn on Always protect crops in the sandbox options to protect them all the time, also in single player. Support me: https://ko-fi.com/stachenuggets
 modversion=1.0.0
 versionMin=42.0.0
