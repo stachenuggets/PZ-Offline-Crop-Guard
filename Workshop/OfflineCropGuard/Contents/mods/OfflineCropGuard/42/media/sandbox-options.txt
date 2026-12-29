@@ -1,0 +1,13 @@
+VERSION = 1,
+
+option OfflineCropGuard.GrowOffline = {
+	type = boolean, default = true, page = OfflineCropGuard, translation = OCG_GrowOffline,
+}
+
+option OfflineCropGuard.ReturnGraceMinutes = {
+	type = integer, min = 0, max = 240, default = 30, page = OfflineCropGuard, translation = OCG_ReturnGraceMinutes,
+}
+
+option OfflineCropGuard.AlwaysProtect = {
+	type = boolean, default = false, page = OfflineCropGuard, translation = OCG_AlwaysProtect,
+}

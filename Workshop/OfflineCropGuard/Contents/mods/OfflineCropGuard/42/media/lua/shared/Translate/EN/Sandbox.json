@@ -1,0 +1,9 @@
+{
+    "Sandbox_OfflineCropGuard": "Offline Crop Guard",
+    "Sandbox_OCG_GrowOffline": "Crops grow while their team is offline",
+    "Sandbox_OCG_GrowOffline_tooltip": "On (default): healthy, watered crops keep growing and wait at their last stage instead of rotting.\nOff: crops pause until someone on the team is back.",
+    "Sandbox_OCG_ReturnGraceMinutes": "Grace after logging in (real minutes)",
+    "Sandbox_OCG_ReturnGraceMinutes_tooltip": "Crops stay protected for this long after the first team member logs in, so there is time to tend them.",
+    "Sandbox_OCG_AlwaysProtect": "Always protect crops",
+    "Sandbox_OCG_AlwaysProtect_tooltip": "On: no planted crop ever dies of neglect, even while its team is online.\nOff (default): crops need care as normal while someone on the team is online."
+}

@@ -1,0 +1,5 @@
+version=1
+title=Offline Crop Guard
+description=Crops don't dry out, sicken, wither or rot while the player who planted them, their faction and their safehouse members are all offline.
+tags=Build 42;Multiplayer
+visibility=unlisted

@@ -1,0 +1,5 @@
+name=Offline Crop Guard
+id=OfflineCropGuard
+description=Crops don't dry out, sicken, wither or rot while everyone who looks after them is offline.
+modversion=1.0.0
+versionMin=42.0.0
